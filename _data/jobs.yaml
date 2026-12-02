@@ -6,14 +6,6 @@
   remote: Fully onsite
   title: Associate Director for Consulting, Center for Advanced Computing
   url: https://jobs.hr.cornell.edu/us/en/job/WDR-00060631/Associate-Director-for-Consulting-Center-for-Advanced-Computing
-- employer: University of North Carolina at Charlotte - OneIT HPC Group
-  expires: 2026-10-02
-  job_type: Full-Time
-  location: Charlotte, NC / Hybrid
-  posted: 2026-09-08
-  remote: Hybrid
-  title: Senior HPC Systems Specialist
-  url: https://jobs.charlotte.edu/postings/70060
 - employer: CSCS / ETH ZÃ¼rich
   expires: 2026-10-31
   job_type: Full-Time
@@ -255,3 +247,27 @@
   remote: Hybrid
   title: Researcher - Artificial Intelligence and High-Performance Computing
   url: https://career.ri.se/en-GB/jobs/8779286-researcher-artificial-intelligence-and-high-performance-computing
+- employer: OpenTrain AI
+  expires: 2026-12-31
+  job_type: Consulting
+  location: Remote
+  posted: 2026-12-01
+  remote: Fully remote
+  title: Aerodynamics Expert for CFD AI Training
+  url: https://www.opentrain.ai/jobs/aerodynamics-and-cfd-ai-training-expert--cmwjnxztc00oy08l0vlh366ih/?ch=hpc_social&sub=hpc-social-cmwjnxzt-20261202
+- employer: UNC Charlotte - OneIT HPC Group
+  expires: 2026-12-15
+  job_type: Full-Time
+  location: Charlotte, NC / Hybrid
+  posted: 2026-12-01
+  remote: Hybrid
+  title: Senior Linux & HPC Systems Specialist
+  url: https://jobs.charlotte.edu/postings/72317
+- employer: Quaisr
+  expires: 2027-01-30
+  job_type: Full-Time
+  location: London, UK
+  posted: 2026-12-02
+  remote: Hybrid
+  title: DevOps/Site Reliability Engineer, Junior/Mid/Senior
+  url: https://quaisr.com/careers/devops-site-reliability-engineer-junior-mid-senior-m-f
