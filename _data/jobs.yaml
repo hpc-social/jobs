@@ -279,14 +279,6 @@
   remote: Fully remote
   title: CUDA Engineering Expert — Remote, Part-Time GPU Engineering
   url: https://www.opentrain.ai/jobs/cuda-engineering-expert--cmwp7smoy00be08l3mtljggkm/?ch=hpc_social&sub=hpc-social-cuda-20261203
-- employer: Alpha Compute Corp.
-  expires: 2026-11-08
-  job_type: Full-Time
-  location: https://www.linkedin.com/jobs/view/4410948568/
-  posted: 2026-05-11
-  remote: Fully remote
-  title: Lead GPU Infrastructure Engineer (HPC Fleet)
-  url: https://www.linkedin.com/jobs/view/4410948568/
 - employer: OpenTrain AI
   expires: 2027-03-06
   job_type: Part-Time
@@ -408,3 +400,11 @@
   remote: Fully onsite
   title: HPC Engineer - Classified Environment
   url: https://jobs.ornl.gov/job/Oak-Ridge-HPC-Engineer-Classified-Environment-TN-37830/1451305300/
+- employer: Confidential employer (recruiting by Orient Path)
+  expires: 2027-01-07
+  job_type: Full-Time
+  location: San Francisco Bay Area preferred, United States
+  posted: 2026-12-08
+  remote: Remote friendly
+  title: Principal AI Inference & Performance Architect
+  url: https://www.postjobfree.com/job/enabs3/principal-ai-inference-san-francisco-ca
