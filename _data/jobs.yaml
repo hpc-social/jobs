@@ -78,14 +78,6 @@
   remote: Remote friendly
   title: Postdoctoral Researcher in HPC
   url: https://www.uni.lu/en/jobs/postdoctoral-researcher-in-hpc/
-- employer: CSC
-  expires: 2026-12-10
-  job_type: Full-Time
-  location: Espoo or Kajaani, Finland
-  posted: 2026-10-07
-  remote: Hybrid
-  title: LUMI-AI Lead Admin
-  url: https://cscfi.recruitee.com/o/senior-system-specialist-lumi-ai-lead-admin
 - employer: University of Vermont, Systems Architecture and Admin
   expires: 2026-12-20
   job_type: Full-Time
@@ -408,3 +400,11 @@
   remote: Remote friendly
   title: Principal AI Inference & Performance Architect
   url: https://www.postjobfree.com/job/enabs3/principal-ai-inference-san-francisco-ca
+- employer: Alpha Compute Corp.
+  expires: 2026-11-08
+  job_type: Full-Time
+  location: https://www.linkedin.com/jobs/view/4410948568/
+  posted: 2026-05-11
+  remote: Fully remote
+  title: Lead GPU Infrastructure Engineer (HPC Fleet)
+  url: https://www.linkedin.com/jobs/view/4410948568/
