@@ -410,14 +410,6 @@
   remote: Fully remote
   title: Computational Life Scientist, Part-Time AI Task Evaluation - Remote
   url: https://www.opentrain.ai/jobs/computational-life-scientist-ai-evaluator--cmw9hyk0500h508jsxbwt1ebt/?ch=hpc_social&sub=p_ai_trainer_ls_hpc_social_20261213
-- employer: Alpha Compute Corp.
-  expires: 2026-11-08
-  job_type: Full-Time
-  location: https://www.linkedin.com/jobs/view/4410948568/
-  posted: 2026-05-11
-  remote: Fully remote
-  title: Lead GPU Infrastructure Engineer (HPC Fleet)
-  url: https://www.linkedin.com/jobs/view/4410948568/
 - employer: Independent Recruiter
   expires: 2027-03-31
   job_type: Consulting
@@ -451,3 +443,12 @@
   remote: Fully onsite
   title: Linux/HPC System Administrator
   url: https://gcc02.safelinks.protection.outlook.com/?url=https%3A%2F%2Furldefense.us%2Fv3%2F__https%3A%2F%2Fgcc02.safelinks.protection.outlook.com%2F%3Furl%3Dhttps*3A*2F*2Furldefense.us*2Fv3*2F__https*3A*2F*2Fargonne.wd1.myworkdayjobs.com*2FArgonne_Careers*2Fjob*2FLemont-IL-USA*2FLinux-HPC-System-Administrator_423819__*3B!!G_uCfscf7eWS!eYbhC1QSdaKp-FhNU4VTKEycR3PHyxVcZolhA5oVBxFBDFak3O8bCMapeYwczoM_DbjXj5j-d3mku7oe*24%26data%3D05*7C02*7Chpc_mgrs*40aps.anl.gov*7C02c34875183d4d56a77408df5c5f5458*7C0cfca18525f749e38ae7704d5326e285*7C0*7C0*7C639331236654058593*7CUnknown*7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ*3D*3D*7C0*7C*7C*7C%26sdata%3D71wDEYW4*2Fg6QM2nyd2mscmYZXtwCQi4vsneNTGw3MLg*3D%26reserved%3D0__%3BJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSUlJSU!!G_uCfscf7eWS!a1lXiIj3DPK7YEWIxn-GipTt49YudpABHRttUByKC8Ha2u7Zgk7QU9Ii8g0xhU3dqZYpBRru74-bhT5a_Q%24&data=05%7C02%7Cayush%40anl.gov%7Cf8f3bf7868cf4a463f2408df5c5f5d00%7C0cfca18525f749e38ae7704d5326e285%7C0%7C0%7C639331236785108460%7CUnknown%7CTWFpbGZsb3d8eyJFbXB0eU1hcGkiOnRydWUsIlYiOiIwLjAuMDAwMCIsIlAiOiJXaW4zMiIsIkFOIjoiTWFpbCIsIldUIjoyfQ%3D%3D%7C0%7C%7C%7C&sdata=vGeo0Wqusy3%2B6yFqHpOdO9tOEOPspBskEJG8pIfZSvE%3D&reserved=0
+- employer: Radiant - https://radiant.co/
+  expires: 2027-01-22
+  job_type: Full-Time
+  location: UK
+  posted: 2026-12-18
+  remote: Hybrid
+  title: Principal Software Engineer - Go, Kubernetes, high-performance networking,
+    GPU servers, and reliability at scale
+  url: https://radiant.co/careers?ashby_jid=55114635-e4fb-4985-ae07-1a662d636cbe#roles
